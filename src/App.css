@@ -1,0 +1,11 @@
+/* App-specific styles - Tailwind handles most styling */
+#root {
+  min-height: 100vh;
+}
+
+/* Smooth animations */
+* {
+  transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
